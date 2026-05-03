@@ -1,0 +1,6 @@
+{
+  "testName": "Cartoon Transformation",
+  "prompt": "Transform image [0] into a beautiful, high-quality 3D Disney-style Pixar cartoon. The person should have large expressive eyes and a cute smile. 3D rendered, vibrant colors, clean lighting.",
+  "status": "SUCCESS",
+  "outputPath": "/Users/shabnamghadar/dev/repos/dress_melody/tests/CARTOON_SUCCESS.png"
+}
